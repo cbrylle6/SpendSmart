@@ -1,4 +1,8 @@
 # SpendSmart
+Castro, Brylle Kent
+
+
+
 
 **AI-Assisted Student Expense Tracking and Budget Management System**
 
