@@ -1,0 +1,68 @@
+/* Global design tokens and reset.
+   This replaces the default Vite template styles, which center the whole
+   page and would break the dashboard layout. */
+:root {
+  --color-primary: #16a34a;
+  --color-primary-dark: #15803d;
+  --color-primary-soft: #dcfce7;
+  --color-blue: #2563eb;
+  --color-blue-soft: #dbeafe;
+  --color-red: #dc2626;
+  --color-red-soft: #fee2e2;
+  --color-amber: #d97706;
+  --color-amber-soft: #fef3c7;
+
+  --color-bg: #f5f7f9;
+  --color-surface: #ffffff;
+  --color-border: #e4e8ec;
+  --color-text: #0f172a;
+  --color-muted: #64748b;
+
+  --radius-card: 18px;
+  --radius-control: 10px;
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 18px rgba(15, 23, 42, 0.05);
+
+  --topbar-height: 64px;
+  --sidebar-width: 248px;
+
+  font-family: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-bg);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

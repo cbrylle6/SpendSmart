@@ -1,0 +1,151 @@
+/* Expenses list, filters and the expense form */
+
+.page-head-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.page-head-row .page-title p {
+  margin-bottom: 0;
+}
+
+/* Buttons */
+.button-primary.button-inline {
+  width: auto;
+  margin-top: 0;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.button-secondary {
+  height: 46px;
+  padding: 0 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button-secondary:hover {
+  background: var(--color-bg);
+}
+
+.button-small {
+  height: 32px;
+  padding: 0 12px;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.button-small:hover {
+  background: var(--color-bg);
+}
+
+.button-danger {
+  color: var(--color-red);
+  border-color: #fecaca;
+}
+
+.button-danger:hover {
+  background: var(--color-red-soft);
+}
+
+.row-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* Dropdowns match the text inputs */
+.form-field select {
+  width: 100%;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+}
+
+.form-field select:focus {
+  border-color: var(--color-primary);
+  outline: 2px solid var(--color-primary-soft);
+}
+
+.form-field.has-error select {
+  border-color: var(--color-red);
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.filters .form-field {
+  flex: 1;
+  min-width: 150px;
+  margin-bottom: 0;
+}
+
+.filters .button-secondary {
+  height: 44px;
+}
+
+.list-summary {
+  margin: 0 0 12px;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+/* Add / edit form */
+.form-card {
+  max-width: 520px;
+  padding: 26px;
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.form-actions .button-primary {
+  width: auto;
+  flex: 1;
+  margin-top: 0;
+}
+
+@media (max-width: 560px) {
+  .filters .form-field {
+    min-width: 100%;
+  }
+
+  .form-card {
+    padding: 18px;
+  }
+}

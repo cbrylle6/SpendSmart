@@ -1,0 +1,18 @@
+{
+  "trainedAt": "2026-12-01T11:13:19",
+  "trainingExamples": 532,
+  "categories": [
+    "Bills",
+    "Communication",
+    "Entertainment",
+    "Food",
+    "Health",
+    "Other",
+    "School Expenses",
+    "School Supplies",
+    "Shopping",
+    "Transportation"
+  ],
+  "crossValidationAccuracy": 0.6674,
+  "heldOutEvaluationAccuracy": 0.9747
+}

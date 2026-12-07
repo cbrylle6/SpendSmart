@@ -1,0 +1,90 @@
+/* Admin dashboard */
+
+.activity-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-height: 300px;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.activity-feed li {
+  display: flex;
+  gap: 12px;
+}
+
+.activity-feed p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.activity-feed span {
+  color: var(--color-muted);
+  font-size: 0.78rem;
+}
+
+.activity-details {
+  color: var(--color-muted);
+}
+
+.activity-dot {
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  margin-top: 6px;
+  border-radius: 50%;
+  background: var(--color-muted);
+}
+
+.activity-dot.kind-auth { background: var(--color-blue); }
+.activity-dot.kind-data { background: var(--color-primary); }
+.activity-dot.kind-account { background: var(--color-amber); }
+.activity-dot.kind-admin { background: var(--color-red); }
+
+.status-pill {
+  display: inline-block;
+  padding: 3px 11px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status-pill.is-active {
+  background: var(--color-primary-soft);
+  color: #166534;
+}
+
+.status-pill.is-suspended {
+  background: var(--color-red-soft);
+  color: #991b1b;
+}
+
+.cell-sub {
+  display: block;
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  font-weight: 400;
+}
+
+.you-badge {
+  margin-left: 8px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--color-blue-soft);
+  color: var(--color-blue);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.button-small:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.button-secondary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

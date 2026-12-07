@@ -1,0 +1,533 @@
+description,category
+Jollibee lunch,Food
+McDo breakfast,Food
+Chowking dimsum,Food
+Rice meal at canteen,Food
+Milk tea,Food
+Siomai rice,Food
+Groceries,Food
+Coffee at Starbucks,Food
+Merienda banana cue,Food
+Pizza with friends,Food
+Burger and fries,Food
+Lunch at carinderia,Food
+Ulam for dinner,Food
+Bottled water,Food
+Snacks from sari-sari store,Food
+Fried chicken,Food
+Samgyupsal dinner,Food
+Ice cream,Food
+Bread and eggs,Food
+Instant noodles,Food
+Breakfast tapsilog,Food
+Dinner at Mang Inasal,Food
+Boba tea,Food
+Cake for birthday,Food
+Canteen food,Food
+Isaw and fishball,Food
+Halo-halo,Food
+Fruits and vegetables,Food
+Pancit canton,Food
+Kape and pandesal,Food
+Jeepney fare,Transportation
+Tricycle fare,Transportation
+Grab ride home,Transportation
+Bus ticket to province,Transportation
+MRT ride,Transportation
+Angkas to campus,Transportation
+Taxi to airport,Transportation
+Gas for motorcycle,Transportation
+Parking fee,Transportation
+Beep card load,Transportation
+Ferry ticket,Transportation
+Van fare to school,Transportation
+Habal-habal,Transportation
+Commute to university,Transportation
+Toll fee,Transportation
+Fare to Ayala,Transportation
+Uber ride,Transportation
+Bike repair,Transportation
+Gasoline refill,Transportation
+Jeep fare back home,Transportation
+Motor taxi,Transportation
+LRT ticket,Transportation
+Bus fare to Cebu City,Transportation
+Pamasahe to school,Transportation
+Tricycle to terminal,Transportation
+Transport allowance,Transportation
+Round trip fare,Transportation
+Taxi fare,Transportation
+Pedicab ride,Transportation
+Notebook and ballpen,School Supplies
+Bond paper,School Supplies
+Highlighters,School Supplies
+Pencil and eraser,School Supplies
+Ruler and compass,School Supplies
+Folder and envelope,School Supplies
+Scientific calculator,School Supplies
+Art materials,School Supplies
+Colored pens,School Supplies
+Index cards,School Supplies
+Sticky notes,School Supplies
+Backpack for school,School Supplies
+Ream of short bond paper,School Supplies
+Marker pens,School Supplies
+Graphing paper,School Supplies
+Binder rings,School Supplies
+Glue and scissors,School Supplies
+Cartolina and markers,School Supplies
+Whiteboard marker,School Supplies
+Lab gown,School Supplies
+Drawing pencils,School Supplies
+Clear book,School Supplies
+Stapler wire,School Supplies
+Correction tape,School Supplies
+Poster board,School Supplies
+USB flash drive,School Supplies
+Pad paper,School Supplies
+Pencil case,School Supplies
+Printing assignment,School Expenses
+Photocopy reviewer,School Expenses
+Tuition fee payment,School Expenses
+Project materials contribution,School Expenses
+Thesis printing,School Expenses
+Laboratory fee,School Expenses
+Field trip fee,School Expenses
+Exam fee,School Expenses
+Enrollment fee,School Expenses
+Library fee,School Expenses
+Class dues,School Expenses
+Uniform payment,School Expenses
+ID replacement,School Expenses
+Org membership fee,School Expenses
+Research binding,School Expenses
+Group project contribution,School Expenses
+School event ticket,School Expenses
+Graduation fee,School Expenses
+Board exam review fee,School Expenses
+Online course fee,School Expenses
+Xerox of handouts,School Expenses
+Foundation day shirt,School Expenses
+Clearance fee,School Expenses
+Practicum requirements,School Expenses
+Student council fee,School Expenses
+Thesis defense expenses,School Expenses
+Printing and lamination,School Expenses
+Textbook rental,School Expenses
+Mobile data load,Communication
+Globe load,Communication
+Smart load 100,Communication
+GoSURF promo,Communication
+Prepaid load,Communication
+Wifi payment,Communication
+Internet cafe,Communication
+Cellphone load,Communication
+Data promo,Communication
+Load for texting,Communication
+TNT load,Communication
+Call credit,Communication
+Postpaid bill,Communication
+Home internet subscription,Communication
+Pisonet,Communication
+Sun load,Communication
+Mobile plan,Communication
+Magic data,Communication
+Giga load,Communication
+Phone credits,Communication
+Wifi voucher,Communication
+Unli call promo,Communication
+Load top up,Communication
+Messenger data,Communication
+Pocket wifi,Communication
+Prepaid wifi,Communication
+Movie ticket,Entertainment
+Netflix subscription,Entertainment
+Spotify student plan,Entertainment
+Concert ticket,Entertainment
+Mobile game top up,Entertainment
+Mobile Legends diamonds,Entertainment
+Computer shop gaming,Entertainment
+Bowling night,Entertainment
+Karaoke with friends,Entertainment
+Videoke,Entertainment
+Billiards,Entertainment
+Steam game,Entertainment
+Arcade tokens,Entertainment
+Cinema snacks and ticket,Entertainment
+Bar hopping,Entertainment
+YouTube Premium,Entertainment
+Amusement park ticket,Entertainment
+Escape room,Entertainment
+Roblox robux,Entertainment
+Beach outing,Entertainment
+Disney plus,Entertainment
+Board game cafe,Entertainment
+Comic book,Entertainment
+Nightout with barkada,Entertainment
+Zoo entrance,Entertainment
+Gaming topup,Entertainment
+Pharmacy vitamins,Health
+Paracetamol,Health
+Doctor consultation,Health
+Dental checkup,Health
+Eye glasses checkup,Health
+Cough syrup,Health
+Medicine for fever,Health
+Hospital bill,Health
+Face mask,Health
+Alcohol and sanitizer,Health
+Gym membership,Health
+Antibiotics,Health
+Laboratory test,Health
+Vitamin C,Health
+Eye drops,Health
+Clinic fee,Health
+Protein shake,Health
+Annual physical exam,Health
+First aid kit,Health
+Pain reliever,Health
+Dental braces adjustment,Health
+Blood pressure check,Health
+Medical certificate,Health
+Vaccine shot,Health
+Contact lens solution,Health
+Therapy session,Health
+New shirt,Shopping
+Shoes,Shopping
+Jeans at mall,Shopping
+Shopee order,Shopping
+Lazada purchase,Shopping
+Bag,Shopping
+Cosmetics,Shopping
+Perfume,Shopping
+Phone case,Shopping
+Earphones,Shopping
+Watch,Shopping
+Skincare products,Shopping
+Hair products,Shopping
+Dress for party,Shopping
+Sandals,Shopping
+Jacket,Shopping
+Sunglasses,Shopping
+Gift for friend,Shopping
+Online shopping,Shopping
+Slippers,Shopping
+Underwear and socks,Shopping
+Hoodie,Shopping
+Charger and cable,Shopping
+Accessories,Shopping
+Toiletries,Shopping
+Shampoo and soap,Shopping
+Laundry detergent,Shopping
+Electric bill share,Bills
+Water bill,Bills
+Boarding house rent,Bills
+Dorm fee,Bills
+Rent for apartment,Bills
+Electricity payment,Bills
+Meralco bill,Bills
+Cable subscription,Bills
+LPG refill,Bills
+Garbage fee,Bills
+Condo dues,Bills
+Utility bills,Bills
+Monthly rent,Bills
+Water and electricity,Bills
+Gas for stove,Bills
+Insurance premium,Bills
+Loan payment,Bills
+Credit card bill,Bills
+Dorm electric share,Bills
+Rent deposit,Bills
+Association dues,Bills
+Bills payment at 7-Eleven,Bills
+Apartment utilities,Bills
+Donation,Other
+Church offering,Other
+Haircut,Other
+Barber,Other
+Laundry service,Other
+Birthday gift for mom,Other
+Cash sent to family,Other
+Lost and found fee,Other
+Lend money to friend,Other
+Bank fee,Other
+Notary fee,Other
+Passport application,Other
+NBI clearance,Other
+Pet food,Other
+Salon,Other
+Repair shoes,Other
+Money remittance fee,Other
+Wedding gift,Other
+Charity,Other
+Miscellaneous,Other
+Tip,Other
+Locksmith,Other
+Breakfast sandwich,Food
+Lunch with classmates,Food
+Sinigang ingredients,Food
+Buying vegetables at the market,Food
+Palengke trip,Food
+Lugaw,Food
+Mami and siopao,Food
+Turon and taho,Food
+Burger steak,Food
+Coke and chips,Food
+Biscuits and juice,Food
+Frappe,Food
+Takoyaki,Food
+Shawarma,Food
+Jollibee spaghetti,Food
+KFC bucket,Food
+Greenwich pizza,Food
+Lechon manok,Food
+Sushi take out,Food
+Water refill,Food
+Cup noodles,Food
+Dinner treat for friends,Food
+Eat out,Food
+Foodpanda order,Food
+GrabFood delivery,Food
+Coffee,Food
+Snack,Food
+Lunch,Food
+Dinner,Food
+Breakfast,Food
+Fare,Transportation
+Gas,Transportation
+Gasoline,Transportation
+Bus fare,Transportation
+Jeep,Transportation
+Tricycle,Transportation
+Commute,Transportation
+Pamasahe,Transportation
+Ride to school,Transportation
+Motorcycle gas,Transportation
+Fuel,Transportation
+Parking,Transportation
+Grab,Transportation
+Taxi,Transportation
+Train fare,Transportation
+Airport transfer,Transportation
+Plane ticket,Transportation
+Boat fare,Transportation
+Shuttle service,Transportation
+Carpool share,Transportation
+Toll gate,Transportation
+Jeepney going home,Transportation
+Tricycle special trip,Transportation
+Bus to Manila,Transportation
+Habal fare,Transportation
+Angkas,Transportation
+Joyride,Transportation
+Move It ride,Transportation
+Bike tire,Transportation
+Pen,School Supplies
+Notebook,School Supplies
+Paper,School Supplies
+Pencil,School Supplies
+Crayons,School Supplies
+Folders,School Supplies
+Index cards and pens,School Supplies
+Binder notebook,School Supplies
+Yellow pad,School Supplies
+Ballpen black,School Supplies
+Bond paper short,School Supplies
+Long bond paper,School Supplies
+Highlighter set,School Supplies
+School bag,School Supplies
+Water color set,School Supplies
+Sketch pad,School Supplies
+Manila paper,School Supplies
+Fasteners,School Supplies
+Paper puncher,School Supplies
+Tape and glue,School Supplies
+Cutter,School Supplies
+Folder with tab,School Supplies
+Book cover,School Supplies
+Pen refill,School Supplies
+Permanent marker,School Supplies
+Tracing paper,School Supplies
+T-square,School Supplies
+Tuition,School Expenses
+Misc fee,School Expenses
+Registration fee,School Expenses
+Printing,School Expenses
+Photocopy,School Expenses
+Xerox,School Expenses
+Research paper printing,School Expenses
+Project fee,School Expenses
+Seminar fee,School Expenses
+Review center fee,School Expenses
+Class shirt,School Expenses
+PE uniform,School Expenses
+Org fee,School Expenses
+Contribution for class project,School Expenses
+Defense fee,School Expenses
+Internship fee,School Expenses
+Bind thesis,School Expenses
+Hardbound thesis,School Expenses
+Library card,School Expenses
+School ID,School Expenses
+Student fee,School Expenses
+Acquaintance party ticket,School Expenses
+Intramurals fee,School Expenses
+Practical exam fee,School Expenses
+Printing of module,School Expenses
+Exam permit,School Expenses
+Load,Communication
+Data,Communication
+Internet,Communication
+Wifi,Communication
+Mobile load 50,Communication
+GCash load,Communication
+Prepaid data 99,Communication
+Phone bill,Communication
+Postpaid plan payment,Communication
+PLDT internet subscription,Communication
+Converge bill,Communication
+Wifi bill share,Communication
+Text promo,Communication
+Buy load for mom,Communication
+Data pack,Communication
+Allnet load,Communication
+DITO load,Communication
+Load 20,Communication
+Prepaid sim,Communication
+SIM card,Communication
+Broadband payment,Communication
+Cellular data,Communication
+Movies,Entertainment
+Cinema,Entertainment
+Games,Entertainment
+Online game,Entertainment
+Netflix,Entertainment
+Spotify,Entertainment
+Concert,Entertainment
+Music festival ticket,Entertainment
+Hangout with friends,Entertainment
+Arcade,Entertainment
+KTV,Entertainment
+Inuman with friends,Entertainment
+Drinks with friends,Entertainment
+Gimmick with barkada,Entertainment
+Mobile game skins,Entertainment
+Valorant points,Entertainment
+Genshin top up,Entertainment
+PS5 game,Entertainment
+Anime streaming,Entertainment
+Manga,Entertainment
+Trip to the beach,Entertainment
+Resort entrance,Entertainment
+Theme park,Entertainment
+Swimming pool entrance,Entertainment
+Medicine,Health
+Medicines,Health
+Vitamins,Health
+Checkup,Health
+Consultation fee,Health
+Dentist,Health
+Tooth extraction,Health
+Eyeglasses,Health
+Prescription glasses,Health
+Ointment,Health
+Flu medicine,Health
+Biogesic,Health
+Neozep,Health
+Mefenamic acid,Health
+Pharmacy,Health
+Mercury Drug,Health
+Blood test,Health
+X-ray,Health
+Ultrasound,Health
+Hospital admission,Health
+Health card,Health
+Zumba class,Health
+Yoga class,Health
+Swimming membership,Health
+Protein powder,Health
+Bandage and betadine,Health
+Clothes,Shopping
+Shirt,Shopping
+Pants,Shopping
+Shorts,Shopping
+Shoes purchase,Shopping
+Rubber shoes,Shopping
+Sneakers,Shopping
+Shopee,Shopping
+Lazada,Shopping
+TikTok shop order,Shopping
+Online order,Shopping
+SM mall,Shopping
+Mall shopping,Shopping
+Uniqlo,Shopping
+Ukay-ukay,Shopping
+Thrift clothes,Shopping
+Makeup,Shopping
+Lipstick,Shopping
+Lotion,Shopping
+Cologne,Shopping
+Deodorant,Shopping
+Soap and shampoo,Shopping
+Toothpaste,Shopping
+Phone cover,Shopping
+Power bank,Shopping
+Mouse and keyboard,Shopping
+Room decor,Shopping
+Water bottle,Shopping
+Umbrella,Shopping
+Wallet,Shopping
+Belt,Shopping
+Rent,Bills
+Electric bill,Bills
+Electricity,Bills
+Water,Bills
+Dorm rent,Bills
+Board and lodging,Bills
+Boarding fee,Bills
+Apartment rent share,Bills
+Rent for the month,Bills
+Monthly dues,Bills
+Utilities,Bills
+Meralco,Bills
+Water district bill,Bills
+Cable TV,Bills
+LPG tank,Bills
+Insurance,Bills
+Loan,Bills
+Installment payment,Bills
+Credit card payment,Bills
+Bills,Bills
+Payment of bills,Bills
+Association fee,Bills
+Utility payment,Bills
+Electric share with roommates,Bills
+Water share with roommates,Bills
+Gift,Other
+Gift for girlfriend,Other
+Gift for teacher,Other
+Birthday gift,Other
+Pasalubong,Other
+Allowance for sibling,Other
+Send money home,Other
+Padala,Other
+Remittance,Other
+Haircut and rebond,Other
+Barbershop,Other
+Salon visit,Other
+Laundry,Other
+Dry cleaning,Other
+Donation for typhoon victims,Other
+Tithes,Other
+Offering,Other
+Pet supplies,Other
+Dog food,Other
+ATM withdrawal fee,Other
+Service charge,Other
+Postal ID fee,Other
+Cash advance,Other
+Loan to classmate,Other
+Fine for late return,Other
+Miscellaneous expenses,Other
+Others,Other

@@ -1,0 +1,42 @@
+/* Settings page */
+
+.settings-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 520px;
+}
+
+.settings-stack .form-card {
+  max-width: none;
+}
+
+.form-card h2 {
+  margin: 0 0 4px;
+  font-size: 1.1rem;
+}
+
+.form-card-intro {
+  margin: 0 0 18px;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.account-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin: 12px 0 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.account-meta dt {
+  color: var(--color-muted);
+  font-size: 0.78rem;
+}
+
+.account-meta dd {
+  margin: 2px 0 0;
+  font-weight: 600;
+}

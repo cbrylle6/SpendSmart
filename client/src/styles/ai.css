@@ -1,0 +1,70 @@
+/* AI category suggestion on the Add Expense form */
+
+.ai-box {
+  margin: -6px 0 16px;
+  padding: 12px 14px;
+  border: 1px solid #bbf7d0;
+  border-radius: var(--radius-control);
+  background: #f0fdf4;
+}
+
+.ai-box.is-neutral {
+  border-color: var(--color-border);
+  background: var(--color-bg);
+}
+
+.ai-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.ai-line.is-muted {
+  color: var(--color-muted);
+}
+
+.ai-tag {
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.ai-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.ai-chip {
+  height: 30px;
+  padding: 0 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-surface);
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.ai-chip:hover {
+  background: var(--color-bg);
+}
+
+.ai-chip.is-selected {
+  border-color: var(--color-primary);
+  background: var(--color-primary-soft);
+  color: #166534;
+  font-weight: 600;
+}
+
+.ai-note {
+  margin: 8px 0 0;
+  color: var(--color-muted);
+  font-size: 0.82rem;
+}
