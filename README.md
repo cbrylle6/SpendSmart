@@ -4,6 +4,7 @@ Barro, Myke Nathanniel
 
 
 
+
 **AI-Assisted Student Expense Tracking and Budget Management System**
 
 SpendSmart helps students record daily expenses, organize them into categories, set weekly or monthly budgets, and see where their money goes. A trained text-classification model suggests the category of an expense from its description.
