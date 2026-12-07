@@ -213,3 +213,6 @@ Tick each item after trying it.
 - [ ] Settings: change name and password
 - [ ] Admin: user list, suspend and reactivate a student, activity feed updates
 - [ ] A student cannot open the admin page
+=======
+# SpendSmart
+>>>>>>> 133e0e868ddcecfa1918157562f65be21300814f
