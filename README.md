@@ -1,6 +1,7 @@
 # SpendSmart
 Castro, Brylle Kent  
 Barro, Myke Nathanniel
+Owerta, Lance M.
 
 
 
