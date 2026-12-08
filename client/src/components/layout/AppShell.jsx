@@ -42,7 +42,11 @@ export default function AppShell() {
               </button>
             </div>
           )}
-          <Outlet context={{ data, loading, error, searchTerm, updatedAt, refresh }} />
+
+          {/* The key makes this block start over on every page change, which plays the page animation */}
+          <div key={location.pathname} className="page-transition">
+            <Outlet context={{ data, loading, error, searchTerm, updatedAt, refresh }} />
+          </div>
         </main>
       </div>
     </div>

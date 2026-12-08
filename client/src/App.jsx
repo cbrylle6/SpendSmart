@@ -26,6 +26,7 @@ import './styles/budgets.css';
 import './styles/reports.css';
 import './styles/settings.css';
 import './styles/admin.css';
+import './styles/theme.css';
 
 // Pages that are already built (any other menu item shows the placeholder).
 const builtPages = [

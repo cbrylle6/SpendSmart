@@ -1,0 +1,358 @@
+/* Dark theme with orange accents, a wood-grain sidebar, and page animations.
+   This file is loaded LAST, so it overrides the colours of the other style files.
+   To go back to the light theme, remove the line  import './styles/theme.css';  from App.jsx. */
+
+/* ---------- Colours ---------- */
+:root {
+  color-scheme: dark; /* dark scrollbars, date pickers and dropdowns */
+
+  --color-bg: #0e0f11;
+  --color-surface: #17191d;
+  --color-border: #2a2d34;
+  --color-text: #f2f2f4;
+  --color-muted: #9aa0ab;
+
+  --color-primary: #f97316;
+  --color-primary-dark: #fb923c; /* lighter orange, used for text and links on dark */
+  --color-primary-soft: rgba(249, 115, 22, 0.16);
+  --color-blue: #60a5fa;
+  --color-blue-soft: rgba(96, 165, 250, 0.16);
+  --color-red: #f87171;
+  --color-red-soft: rgba(248, 113, 113, 0.16);
+  --color-amber: #fbbf24;
+  --color-amber-soft: rgba(251, 191, 36, 0.16);
+
+  --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+/* ---------- Cards ---------- */
+.panel,
+.summary-card,
+.category-card,
+.budget-card,
+.form-card {
+  background: linear-gradient(180deg, #1c1f24 0%, #16181c 100%);
+  border: 1px solid var(--color-border);
+}
+
+/* ---------- Top bar and logo ---------- */
+.topbar {
+  background: linear-gradient(180deg, #1b1d21 0%, #15171a 100%);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.brand-logo {
+  box-sizing: content-box;
+  height: 34px;
+  padding: 3px 4px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+.brand-spend {
+  color: #f2f2f4;
+}
+
+.brand-smart {
+  color: var(--color-primary);
+}
+
+/* Lets the search box shrink on narrow phone screens so the bell and profile stay visible */
+.search {
+  min-width: 0;
+}
+
+/* ---------- Wood-grain sidebar with raised "keys" ---------- */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  background:
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.22) 0 1px, transparent 1px 6px),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.06) 0 2px, transparent 2px 17px),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.14) 0 3px, transparent 3px 29px),
+    linear-gradient(180deg, #6b4423 0%, #4a2f17 55%, #3b2412 100%);
+  border-right: 1px solid #24160a;
+  box-shadow: inset -8px 0 16px rgba(0, 0, 0, 0.35), inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+}
+
+.sidebar nav {
+  gap: 10px;
+}
+
+.sidebar .nav-link {
+  border: 1px solid #0b0c0e;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #1d2024 0%, #14161a 100%);
+  color: #b9bec8;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 3px 6px rgba(0, 0, 0, 0.55);
+  transition: transform 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.sidebar .nav-link:hover {
+  background: linear-gradient(180deg, #23262b 0%, #181a1f 100%);
+  color: #fff;
+  transform: translateX(3px);
+}
+
+.sidebar .nav-link:active {
+  transform: translateX(3px) scale(0.98);
+}
+
+.sidebar .nav-link.is-active {
+  background: linear-gradient(180deg, #2a231b 0%, #1a1713 100%);
+  color: var(--color-primary);
+  box-shadow:
+    inset 3px 0 0 var(--color-primary),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 0 0 1px rgba(249, 115, 22, 0.28),
+    0 3px 6px rgba(0, 0, 0, 0.55);
+}
+
+/* Digital clock at the bottom of the sidebar */
+.sidebar-clock {
+  margin-top: auto;
+  padding: 14px 12px 12px;
+  border: 1px solid #090a0c;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #0c0d0f 0%, #17191d 100%);
+  box-shadow:
+    inset 0 3px 10px rgba(0, 0, 0, 0.75),
+    0 1px 0 rgba(255, 255, 255, 0.09);
+  text-align: center;
+}
+
+.clock-time {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 2px;
+  color: var(--color-primary);
+  font-family: Consolas, 'SFMono-Regular', ui-monospace, monospace;
+  font-size: 1.9rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 12px rgba(249, 115, 22, 0.55);
+}
+
+.clock-time i {
+  font-style: normal;
+  animation: clock-blink 1s steps(1) infinite;
+}
+
+.clock-time small {
+  margin-left: 8px;
+  color: #4ade80;
+  font-size: 1rem;
+  text-shadow: 0 0 8px rgba(74, 222, 128, 0.5);
+}
+
+.clock-date {
+  margin-top: 4px;
+  color: var(--color-muted);
+  font-size: 0.78rem;
+}
+
+@keyframes clock-blink {
+  50% {
+    opacity: 0.25;
+  }
+}
+
+/* ---------- Buttons ---------- */
+.button-primary,
+.hero-button:not(.is-ghost) {
+  color: #1a1207;
+  font-weight: 700;
+}
+
+.button-primary {
+  background: var(--color-primary);
+}
+
+.button-primary:hover:not(:disabled) {
+  background: var(--color-primary-dark);
+}
+
+.hero-button:not(.is-ghost) {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+}
+
+.hero-button.is-ghost {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.button-danger {
+  border-color: rgba(248, 113, 113, 0.4);
+}
+
+/* ---------- Dashboard banner ---------- */
+.dash-hero {
+  border: 1px solid rgba(249, 115, 22, 0.28);
+  background:
+    radial-gradient(circle at 88% 0%, rgba(249, 115, 22, 0.35), transparent 55%),
+    linear-gradient(135deg, #1f2125 0%, #14161a 100%);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- Sign in and register pages ---------- */
+.auth-aside {
+  background:
+    radial-gradient(circle at 20% 100%, rgba(249, 115, 22, 0.32), transparent 55%),
+    linear-gradient(160deg, #1f2125 0%, #101214 100%);
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #1e2127 inset;
+  -webkit-text-fill-color: var(--color-text);
+  caret-color: var(--color-text);
+}
+
+/* ---------- Messages and badges (text colours that were written for a light page) ---------- */
+.alert-error {
+  color: #fca5a5;
+}
+
+.alert-success {
+  background: rgba(74, 222, 128, 0.14);
+  color: #86efac;
+}
+
+.alert-warning,
+.status-badge.is-warning,
+.budget-list-note.is-warning {
+  color: #fcd34d;
+}
+
+.status-badge.is-exceeded,
+.budget-list-note.is-exceeded,
+.status-pill.is-suspended {
+  color: #fca5a5;
+}
+
+.status-pill.is-active {
+  background: rgba(74, 222, 128, 0.14);
+  color: #86efac;
+}
+
+.bell-item.is-unread {
+  background: #1d2025;
+}
+
+.ai-box {
+  border-color: rgba(249, 115, 22, 0.4);
+  background: rgba(249, 115, 22, 0.08);
+}
+
+.ai-box.is-neutral {
+  border-color: var(--color-border);
+  background: var(--color-bg);
+}
+
+.ai-chip.is-selected {
+  color: var(--color-primary-dark);
+}
+
+.segmented button.is-active {
+  background: #262a30;
+}
+
+/* ---------- Charts (Recharts) ---------- */
+.recharts-bar-rectangle path,
+.recharts-bar-rectangle .recharts-rectangle {
+  fill: var(--color-primary);
+}
+
+.recharts-area-curve {
+  stroke: var(--color-primary);
+}
+
+#expenseFill stop {
+  stop-color: var(--color-primary);
+}
+
+.recharts-cartesian-grid line {
+  stroke: rgba(255, 255, 255, 0.08);
+}
+
+.recharts-cartesian-axis-tick-value {
+  fill: var(--color-muted);
+}
+
+.recharts-tooltip-cursor {
+  fill: rgba(255, 255, 255, 0.06);
+}
+
+.recharts-default-tooltip {
+  border: 1px solid #343842 !important;
+  border-radius: 10px;
+  background-color: #1e2127 !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.recharts-tooltip-label,
+.recharts-tooltip-item {
+  color: var(--color-text) !important;
+}
+
+/* ---------- Page animations ---------- */
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* "backwards" means the animation only controls the start, so hover effects still work afterwards */
+.page-transition {
+  animation: page-in 0.35s ease backwards;
+}
+
+.page-transition .summary-grid > *,
+.page-transition .category-grid > *,
+.page-transition .budget-grid > *,
+.page-transition .dashboard-grid > *,
+.page-transition .help-content > *,
+.page-transition .settings-stack > * {
+  animation: card-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+.page-transition .dash-hero {
+  animation: card-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+/* Cards appear one after another */
+.page-transition :is(.summary-grid, .category-grid, .budget-grid, .dashboard-grid, .help-content, .settings-stack) > :nth-child(1) { animation-delay: 0.04s; }
+.page-transition :is(.summary-grid, .category-grid, .budget-grid, .dashboard-grid, .help-content, .settings-stack) > :nth-child(2) { animation-delay: 0.1s; }
+.page-transition :is(.summary-grid, .category-grid, .budget-grid, .dashboard-grid, .help-content, .settings-stack) > :nth-child(3) { animation-delay: 0.16s; }
+.page-transition :is(.summary-grid, .category-grid, .budget-grid, .dashboard-grid, .help-content, .settings-stack) > :nth-child(4) { animation-delay: 0.22s; }
+.page-transition :is(.summary-grid, .category-grid, .budget-grid, .dashboard-grid, .help-content, .settings-stack) > :nth-child(5) { animation-delay: 0.28s; }
+.page-transition :is(.summary-grid, .category-grid, .budget-grid, .dashboard-grid, .help-content, .settings-stack) > :nth-child(6) { animation-delay: 0.34s; }
+.page-transition :is(.summary-grid, .category-grid, .budget-grid, .dashboard-grid, .help-content, .settings-stack) > :nth-child(n + 7) { animation-delay: 0.4s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .page-transition,
+  .page-transition *,
+  .clock-time i {
+    animation: none !important;
+  }
+}

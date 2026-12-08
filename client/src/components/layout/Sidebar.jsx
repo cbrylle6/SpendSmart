@@ -1,5 +1,6 @@
 import { NavLink } from 'react-router-dom';
 import Icon from '../common/Icon';
+import SidebarClock from './SidebarClock';
 
 // "items" is the menu to show (students and admins get different menus).
 export default function Sidebar({ items, isOpen, onClose }) {
@@ -11,9 +12,7 @@ export default function Sidebar({ items, isOpen, onClose }) {
         aria-hidden="true"
       />
       <aside className={`sidebar ${isOpen ? 'is-open' : ''}`}>
-      <div className="sidebar-brand"></div>
-
-  <nav aria-label="Main navigation">
+        <nav aria-label="Main navigation">
           {items.map((item) => (
             <NavLink
               key={item.id}
@@ -26,6 +25,8 @@ export default function Sidebar({ items, isOpen, onClose }) {
             </NavLink>
           ))}
         </nav>
+
+        <SidebarClock />
       </aside>
     </>
   );
