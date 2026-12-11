@@ -1,8 +1,10 @@
 # SpendSmart
+
+Group PennyWise
 Castro, Brylle Kent  
 Barro, Myke Nathanniel  
 Owerta, Lance M.
-
+Molinas, Ruben
 
 
 
