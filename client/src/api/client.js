@@ -1,6 +1,6 @@
 // One place that talks to the Express API. It adds the login token automatically.
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://192.168.1.6:5000/api';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://192.168.254.135:5000/api';
 const TOKEN_KEY = 'spendsmart_token';
 
 export class ApiError extends Error {
