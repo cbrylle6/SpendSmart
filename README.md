@@ -10,6 +10,7 @@ Owerta, Lance M.
 
 Molinas, Ruben
 
+Davidon, Michael
 
 
 **AI-Assisted Student Expense Tracking and Budget Management System**
