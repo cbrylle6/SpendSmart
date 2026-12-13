@@ -6,7 +6,7 @@ async function categoryExists(id) {
   const [rows] = await pool.query('SELECT id FROM categories WHERE id = ?', [id]);
   return rows.length > 0;
 }
-
+//
 // Only one budget is allowed per user + category + period.
 async function isDuplicate(userId, categoryId, period, excludeId = null) {
   const params = [userId, period];

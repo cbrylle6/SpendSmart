@@ -10,7 +10,7 @@ function fillClass(status) {
   if (status === 'warning') return 'tone-amber';
   return '';
 }
-
+//
 export default function BudgetsPage() {
   const location = useLocation();
   const [budgets, setBudgets] = useState([]);

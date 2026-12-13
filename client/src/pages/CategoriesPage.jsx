@@ -7,7 +7,7 @@ export default function CategoriesPage() {
   const [categories, setCategories] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
-
+//
   useEffect(() => {
     let cancelled = false;
 
