@@ -79,7 +79,7 @@ CREATE TABLE expenses (
     FOREIGN KEY (ai_predicted_category_id) REFERENCES categories(id) ON DELETE SET NULL,
   CONSTRAINT chk_expenses_amount CHECK (amount > 0)
 ) ENGINE=InnoDB;
-
+//
 -- ---------------------------------------------------------------------
 -- 4. budgets
 -- category_id NULL  = overall budget for all spending
