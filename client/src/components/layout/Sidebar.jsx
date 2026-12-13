@@ -1,7 +1,7 @@
 import { NavLink } from 'react-router-dom';
 import Icon from '../common/Icon';
 import SidebarClock from './SidebarClock';
-
+//
 // "items" is the menu to show (students and admins get different menus).
 export default function Sidebar({ items, isOpen, onClose }) {
   return (

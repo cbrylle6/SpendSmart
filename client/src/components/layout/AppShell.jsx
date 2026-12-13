@@ -5,7 +5,7 @@ import Topbar from './Topbar';
 import { useAuth } from '../../context/AuthContext';
 import useDashboardData from '../../hooks/useDashboardData';
 import { adminNavItems, navItems } from '../../constants/navigation';
-
+//
 // The frame around every logged-in page: top bar, sidebar, and the page itself.
 export default function AppShell() {
   const { user, logout } = useAuth();

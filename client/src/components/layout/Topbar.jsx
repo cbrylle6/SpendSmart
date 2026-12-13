@@ -17,7 +17,7 @@ export default function Topbar({
         .join('')
         .toUpperCase()
     : '';
-
+//
   return (
     <header className="topbar">
       <button

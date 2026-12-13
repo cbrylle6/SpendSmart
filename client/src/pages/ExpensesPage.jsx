@@ -45,7 +45,7 @@ export default function ExpensesPage() {
           if (!cancelled) setLoading(false);
         });
     }, 300);
-
+//
     return () => {
       cancelled = true;
       clearTimeout(timer);

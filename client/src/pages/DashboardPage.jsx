@@ -15,7 +15,7 @@ function greeting() {
   if (hour < 18) return 'Good afternoon';
   return 'Good evening';
 }
-
+//
 function budgetStatus(used, hasBudget) {
   if (!hasBudget) return 'You have not set a monthly budget yet.';
   if (used >= 100) return 'You have gone over your monthly budget.';
