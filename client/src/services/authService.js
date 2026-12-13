@@ -8,8 +8,8 @@ export const registerRequest = (fullName, email, password) =>
 
 export const fetchCurrentUser = () => apiRequest('/auth/me');
 
-export const updateProfileRequest = (fullName, email) =>
-  apiRequest('/auth/profile', { method: 'PUT', body: { fullName, email } });
+export const forgotPasswordRequest = (email) =>
+  apiRequest('/auth/forgot-password', { method: 'POST', body: { email } });
 
-export const changePasswordRequest = (currentPassword, newPassword) =>
-  apiRequest('/auth/password', { method: 'PUT', body: { currentPassword, newPassword } });
+export const resetPasswordRequest = (token, password) =>
+  apiRequest('/auth/reset-password', { method: 'POST', body: { token, password } });

@@ -179,14 +179,15 @@ const STUDENT_SECTIONS = [
     ],
     link: { to: '/categories', label: 'Open Categories' },
   },
-  {
+      {
     id: 'account',
     title: 'Your account and notifications',
     steps: [
       <>
-        Go to <strong>Settings</strong> to change your name, email or password.
+        If you forget your password, click <strong>Forgot password?</strong> on the Log in page and
+        enter your email.
       </>,
-      <>To change your password, enter your current password first, then the new one twice.</>,
+      <>Open the link that is sent to you and choose a new password. The link works for 1 hour.</>,
     ],
     notes: [
       <>
@@ -194,7 +195,6 @@ const STUDENT_SECTIONS = [
         to clear the badge.
       </>,
     ],
-    link: { to: '/settings', label: 'Open Settings' },
   },
 ];
 
@@ -227,17 +227,7 @@ const ADMIN_SECTIONS = [
     ],
     link: { to: '/admin', label: 'Open the admin dashboard' },
   },
-  {
-    id: 'account',
-    title: 'Your account',
-    steps: [
-      <>
-        Go to <strong>Settings</strong> to change your name, email or password.
-      </>,
-      <>To change your password, enter your current password first, then the new one twice.</>,
-    ],
-    link: { to: '/settings', label: 'Open Settings' },
-  },
+    
 ];
 
 const STUDENT_FAQ = [
@@ -267,7 +257,7 @@ const STUDENT_FAQ = [
   },
   {
     q: 'I forgot my password.',
-    a: 'There is no password reset yet. Please contact the person who runs your SpendSmart system.',
+        a: 'On the Log in page, click Forgot password?, enter your email, and open the link that is sent to you. The link works for 1 hour.',
   },
 ];
 

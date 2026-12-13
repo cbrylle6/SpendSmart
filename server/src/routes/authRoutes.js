@@ -1,11 +1,11 @@
 import { Router } from 'express';
 import { body } from 'express-validator';
 import {
-  changePassword,
+  forgotPassword,
   login,
   me,
   register,
-  updateProfile,
+  resetPassword,
 } from '../controllers/authController.js';
 import { requireAuth } from '../middleware/auth.js';
 import { validate } from '../middleware/validate.js';
@@ -21,7 +21,7 @@ const fullNameRule = () =>
 const emailRule = () =>
   body('email').trim().toLowerCase().isEmail().withMessage('Enter a valid email address.');
 
-// Used for register and for the new password in "change password".
+// Used for register and for the new password in "reset password".
 const strongPasswordRule = (field) =>
   body(field)
     .isLength({ min: 8 })
@@ -42,17 +42,13 @@ router.post(
 
 router.get('/me', requireAuth, me);
 
-router.put('/profile', requireAuth, [fullNameRule(), emailRule()], validate, updateProfile);
+router.post('/forgot-password', [emailRule()], validate, forgotPassword);
 
-router.put(
-  '/password',
-  requireAuth,
-  [
-    body('currentPassword').notEmpty().withMessage('Enter your current password.'),
-    strongPasswordRule('newPassword'),
-  ],
+router.post(
+  '/reset-password',
+  [body('token').isLength({ min: 20 }).withMessage('This reset link is not valid.'), strongPasswordRule('password')],
   validate,
-  changePassword
+  resetPassword
 );
 
 export default router;

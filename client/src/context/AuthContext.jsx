@@ -48,14 +48,9 @@ export function AuthProvider({ children }) {
     setUser(null);
   }, []);
 
-  // Merges new details (for example after editing the profile) into the logged-in user.
-  const updateUser = useCallback((changes) => {
-    setUser((current) => (current ? { ...current, ...changes } : current));
-  }, []);
-
   const value = useMemo(
-    () => ({ user, loading, login, register, logout, updateUser }),
-    [user, loading, login, register, logout, updateUser]
+    () => ({ user, loading, login, register, logout }),
+    [user, loading, login, register, logout]
   );
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;

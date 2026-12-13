@@ -1,6 +1,5 @@
 activity_logsactivity_logsColumnsColumnsColumns-- =====================================================================
 -- SpendSmart - database/spendsmart_db.sql
--- Import via phpMyAdmin: Import tab -> choose this file -> Go.
 -- Works on XAMPP's MariaDB / MySQL (InnoDB, utf8mb4).
 -- =====================================================================
 
@@ -13,6 +12,7 @@ USE spendsmart_db;
 -- Drop in child-to-parent order so the file can be re-imported safely.
 -- WARNING: re-importing wipes all data in these tables.
 SET FOREIGN_KEY_CHECKS = 0;
+DROP TABLE IF EXISTS password_resets;
 DROP TABLE IF EXISTS activity_logs;
 DROP TABLE IF EXISTS notifications;
 DROP TABLE IF EXISTS budgets;
@@ -142,8 +142,27 @@ CREATE TABLE activity_logs (
 ) ENGINE=InnoDB;
 
 -- ---------------------------------------------------------------------
+-- 7. password_resets (for "Forgot password")
+-- Only a SHA-256 hash of the reset token is stored. A link works once and
+-- expires after 1 hour.
+-- ---------------------------------------------------------------------
+CREATE TABLE password_resets (
+  id         INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  user_id    INT UNSIGNED NOT NULL,
+  token_hash CHAR(64) NOT NULL,
+  expires_at DATETIME NOT NULL,
+  used_at    DATETIME NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_password_resets_token (token_hash),
+  KEY idx_password_resets_user (user_id),
+  CONSTRAINT fk_password_resets_user
+    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB;
+
+-- ---------------------------------------------------------------------
 -- Seed data: categories only.
--- Test users and sample expenses are created by server/seed.js (Step 5),
+-- Test users and sample expenses are created by server/seed.js,
 -- because passwords must be hashed with bcrypt, not typed into SQL.
 -- ---------------------------------------------------------------------
 INSERT INTO categories (name, color) VALUES

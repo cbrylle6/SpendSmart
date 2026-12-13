@@ -10,6 +10,7 @@ export default function LoginPage() {
   const navigate = useNavigate();
   const location = useLocation();
   const from = location.state?.from?.pathname || '/dashboard';
+  const notice = location.state?.notice || '';
 
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -51,6 +52,11 @@ export default function LoginPage() {
       }
     >
       <form onSubmit={handleSubmit} noValidate>
+        {notice && (
+          <div className="alert alert-success" role="status">
+            {notice}
+          </div>
+        )}
         {serverError && (
           <div className="alert alert-error" role="alert">
             {serverError}
@@ -76,6 +82,10 @@ export default function LoginPage() {
           error={errors.password}
           autoComplete="current-password"
         />
+
+        <div className="forgot-row">
+          <Link to="/forgot-password">Forgot password?</Link>
+        </div>
 
         <button type="submit" className="button-primary" disabled={submitting}>
           {submitting ? 'Logging in...' : 'Log in'}

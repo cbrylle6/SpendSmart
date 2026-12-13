@@ -11,7 +11,8 @@ import CategoriesPage from './pages/CategoriesPage';
 import BudgetsPage from './pages/BudgetsPage';
 import BudgetFormPage from './pages/BudgetFormPage';
 import ReportsPage from './pages/ReportsPage';
-import SettingsPage from './pages/SettingsPage';
+import ForgotPasswordPage from './pages/ForgotPasswordPage';
+import ResetPasswordPage from './pages/ResetPasswordPage';
 import HelpPage from './pages/HelpPage';
 import AdminDashboardPage from './pages/AdminDashboardPage';
 import ComingSoonPage from './pages/ComingSoonPage';
@@ -24,7 +25,6 @@ import './styles/expenses.css';
 import './styles/categories.css';
 import './styles/budgets.css';
 import './styles/reports.css';
-import './styles/settings.css';
 import './styles/admin.css';
 import './styles/theme.css';
 
@@ -35,7 +35,6 @@ const builtPages = [
   'categories',
   'budgets',
   'reports',
-  'settings',
   'help',
 ];
 
@@ -56,6 +55,8 @@ export default function App() {
       <Route element={<GuestRoute />}>
         <Route path="/login" element={<LoginPage />} />
         <Route path="/register" element={<RegisterPage />} />
+        <Route path="/forgot-password" element={<ForgotPasswordPage />} />
+        <Route path="/reset-password" element={<ResetPasswordPage />} />
       </Route>
 
       <Route element={<ProtectedRoute />}>
@@ -69,7 +70,6 @@ export default function App() {
           <Route path="/budgets/new" element={<BudgetFormPage />} />
           <Route path="/budgets/:id/edit" element={<BudgetFormPage />} />
           <Route path="/reports" element={<ReportsPage />} />
-          <Route path="/settings" element={<SettingsPage />} />
           <Route path="/help" element={<HelpPage />} />
 
           {/* Only administrators can open this; students are sent back to /dashboard */}

@@ -31,6 +31,8 @@ const ACTION_LABELS = {
   BUDGET_DELETED: 'deleted a budget',
   PROFILE_UPDATED: 'updated their profile',
   PASSWORD_CHANGED: 'changed their password',
+  PASSWORD_RESET_REQUESTED: 'requested a password reset',
+  PASSWORD_RESET: 'reset their password',
   USER_SUSPENDED: 'suspended an account',
   USER_REACTIVATED: 'reactivated an account',
 };
@@ -38,7 +40,7 @@ const ACTION_LABELS = {
 function activityKind(action) {
   if (action === 'LOGIN' || action === 'REGISTER') return 'auth';
   if (action.startsWith('USER_')) return 'admin';
-  if (action === 'PROFILE_UPDATED' || action === 'PASSWORD_CHANGED') return 'account';
+  if (action.startsWith('PASSWORD_') || action === 'PROFILE_UPDATED') return 'account';
   return 'data';
 }
 
