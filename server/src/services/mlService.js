@@ -4,7 +4,7 @@ export class MlUnavailableError extends Error {}
 
 // 127.0.0.1 instead of "localhost" avoids a Windows quirk where localhost resolves to IPv6.
 const ML_SERVICE_URL = process.env.ML_SERVICE_URL || 'http://127.0.0.1:5001';
-
+//
 // Returns { category, confidence, alternatives: [{ category, confidence }, ...] }.
 export async function predictCategoryName(description) {
   let response;

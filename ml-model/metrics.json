@@ -15,4 +15,4 @@
   ],
   "crossValidationAccuracy": 0.6674,
   "heldOutEvaluationAccuracy": 0.9747
-}
+} 

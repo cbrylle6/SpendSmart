@@ -14,7 +14,7 @@ import '../styles/ai.css';
 const MIN_CHARS = 3; // the AI starts after this many characters
 const DEBOUNCE_MS = 600; // wait until the student pauses typing
 const AUTO_SELECT_MIN = 0.4; // below this confidence the AI mentions its guess but does not choose
-
+//
 const percent = (value) => `${Math.round(value * 100)}%`;
 
 function validate({ description, amount, categoryId, expenseDate }) {

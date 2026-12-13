@@ -31,7 +31,7 @@ export async function predictCategory(req, res, next) {
         message: 'The AI model uses categories that are not in the database. Retrain the model.',
       });
     }
-
+//
     res.json({ prediction: options[0], alternatives: options.slice(1) });
   } catch (err) {
     next(err);

@@ -27,7 +27,7 @@ DATASET_PATH = HERE / "dataset.csv"
 EVALUATION_PATH = HERE / "evaluation.csv"
 MODEL_PATH = HERE / "model.joblib"
 METRICS_PATH = HERE / "metrics.json"
-
+//
 # Descriptions from the project description, used as a quick sanity check after training.
 SAMPLE_DESCRIPTIONS = [
     "Jollibee lunch",
