@@ -22,8 +22,7 @@
 }
 
 .auth-aside .brand-mark {
-  background: #fff;
-  color: var(--color-primary-dark);
+  background: transparent;
 }
 
 .auth-aside-message h2 {
